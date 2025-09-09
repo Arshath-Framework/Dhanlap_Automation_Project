@@ -1,5 +1,6 @@
 package stepdefinitions;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.testng.Assert;
 import base.BaseClass;
@@ -61,9 +62,11 @@ public class CheckEligibility extends BaseClass {
 
 	@And("Enter the six digit otp")
 	public void enter_the_six_digit_otp() throws Throwable {
-		waithelper.waitForElementwithFluentwait(driver, checkobj.enter_otp());
-		javascripthelper.scrollToElement(checkobj.enter_otp());
-		checkobj.enter_otp().sendKeys("123456");
+//		waithelper.waitForElementwithFluentwait(driver, checkobj.enter_otp());
+//		javascripthelper.scrollToElement(checkobj.enter_otp());
+		//checkobj.enter_otp().sendKeys("123456");
+		waithelper.waitForOTP(By.id("otp2"), null);
+		System.out.println("The MFcenral OTP Entered Successfully!");
 	}
 
 	@And("User click submit btn")
@@ -76,8 +79,10 @@ public class CheckEligibility extends BaseClass {
 	public void user_enter_kfintech_otp_and_submit() throws Throwable {
 		waithelper.waitForElementwithFluentwait(driver, checkobj.kfintech_text());
 		Assert.assertTrue(checkobj.kfintech_text().isDisplayed(), "Enter OTP received from KFintech");
-		waithelper.waitForElementwithFluentwait(driver, checkobj.kfintech_otp());
-		checkobj.kfintech_otp().sendKeys("987654");
+//		waithelper.waitForElementwithFluentwait(driver, checkobj.kfintech_otp());
+//		checkobj.kfintech_otp().sendKeys("987654");
+		waithelper.waitForOTP(By.name("kfintech_otp"), null);
+		System.out.println("The KFintech OTP Entered Successfully!");
 		waithelper.waitForElementwithFluentwait(driver, checkobj.Kfin_submit_otp());
 		checkobj.Kfin_submit_otp().click();
 	}
@@ -118,7 +123,7 @@ public class CheckEligibility extends BaseClass {
 		waithelper.waitForElementwithFluentwait(driver, retailobj.loan_amount());
 		String loanamt = retailobj.loan_amount().getText();
 		System.out.println("Combo screen displayed successfully.");
-		System.out.println("The Eligible loan amount is =" +loanamt);
+		System.out.println("The Eligible loan amount is = " +loanamt);
 	}
 
 }

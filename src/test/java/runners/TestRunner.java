@@ -8,7 +8,7 @@ import io.cucumber.testng.CucumberOptions;
 import java.io.File;
 
 @CucumberOptions(
-    features = "src/test/java/features/ExistingcheckEligibility.feature",
+    features = "src/test/java/features/Retailflow.feature",
     glue = "stepdefinitions",
     plugin = {
         "pretty",

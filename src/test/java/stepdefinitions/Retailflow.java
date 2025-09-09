@@ -46,6 +46,7 @@ public class Retailflow extends BaseClass{
 		  retailobj.verify_otp_text().isDisplayed();
 		  
 		  waithelper.waitForOTP(By.id("mobile_or_email_otp"), By.id("resendButton"));
+		  System.out.println("The Mobile OTP Entered Successfully!");
 			  
 	}
 

@@ -45,7 +45,7 @@ public class ExistingCheckEligibility extends BaseClass {
 //		waithelper.waitForElementwithFluentwait(driver, retailobj.cas_otp());
 //		retailobj.cas_otp().sendKeys("987654");
 		waithelper.waitForOTP(By.id("otp"), null);
-		
+		System.out.println("The CAS OTP Entered Successfully!");
 		
 		waithelper.waitForElementwithFluentwait(driver, retailobj.cas_submit());
 		retailobj.cas_submit().click();

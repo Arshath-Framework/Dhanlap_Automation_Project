@@ -54,11 +54,18 @@ public class Retailflow_Obj {
 		return lamf_getstarted;
 	}
 
-	@FindBy(xpath = "(//input[@id='pan_no'])[1]")
+	@FindBy(xpath = "(//div[@id='pan_no_container'])[1]")
 	private WebElement lamf_panno;
 
 	public WebElement lamf_panno() {
 		return lamf_panno;
+	}
+	
+	@FindBy(xpath = "//input[@id='pan_no']")
+	private WebElement lamf_panno1;
+
+	public WebElement lamf_panno1() {
+		return lamf_panno1;
 	}
 
 	@FindBy(xpath = "//select[@id='day']")
@@ -194,14 +201,15 @@ public class Retailflow_Obj {
 	public WebElement PAN_Number() {
 		return PAN_Number;
 	}
-
+	
+	
 	@FindBy(xpath = "//input[@id='core_user_mobile']")
 	private WebElement Mobile_Number;
 
 	public WebElement Mobile_Number() {
 		return Mobile_Number;
 	}
-
+	
 	@FindBy(xpath = "//input[@id='core_user_email']")
 	private WebElement E_mail;
 
@@ -238,26 +246,11 @@ public class Retailflow_Obj {
 	}
 
 	@FindBy(xpath = "//button[contains(text(),'Verify OTP')]")
-	private WebElement Verify_otp;
+	private WebElement lamf_Verify_otp;
 
-	public WebElement Verify_otp() {
-		return Verify_otp;
+	public WebElement lamf_Verify_otp() {
+		return lamf_Verify_otp;
 	}
-
-	@FindBy(xpath = "//div[contains(text(),'Eligible loan amount')]")
-	private WebElement Eligible_loan_amount;
-
-	public WebElement Eligible_loan_amount() {
-		return Eligible_loan_amount;
-	}
-
-	@FindBy(xpath = "//div[@class='css-text-146c3p1 text-neutral-900 text-xl font-semibold']")
-	private WebElement loan_amount;
-
-	public WebElement loan_amount() {
-		return loan_amount;
-	}
-
 	@FindBy(xpath = "//div[contains(text(), 'Let us verify your CAS')]")
 	private WebElement Let_us_verify_your_CAS;
 
@@ -271,12 +264,57 @@ public class Retailflow_Obj {
 	public WebElement cas_otp() {
 		return cas_otp;
 	}
-
+	
 	@FindBy(xpath = "//button[normalize-space()='Submit']")
 	private WebElement cas_submit;
 
 	public WebElement cas_submit() {
 		return cas_submit;
+	}
+	
+	@FindBy(xpath = "(//span[@id=\"confirm\"])[1]")
+	private WebElement lamf_discard;
+
+	public WebElement lamf_discard() {
+		return lamf_discard;
+	}
+
+	@FindBy(xpath = "//div/input[@id='OtherReason_LAMF']")
+	private WebElement discard_otherreason;
+
+	public WebElement discard_otherreason() {
+		return discard_otherreason;
+	}
+
+	@FindBy(xpath = "(//button[contains(text(),'Discard and start a new loan')])[1]")
+	private WebElement discard_startnewloan;
+
+	public WebElement discard_startnewloan() {
+		return discard_startnewloan;
+	}
+
+	@FindBy(xpath = "//div[@class=\"mt-4 modal-close-LAMF text-center pt-3.5 pb-3 cursor-pointer bg-indigo-500 text-white rounded-xl text-sm\"]")
+	private WebElement discard_cancel;
+
+	public WebElement discard_cancel() {
+		return discard_cancel;
+	}
+
+	
+	//************************Combo Screen************************//
+	
+	@FindBy(xpath = "//div[contains(text(),'Eligible loan amount')]")
+	private WebElement Eligible_loan_amount;
+
+	public WebElement Eligible_loan_amount() {
+		return Eligible_loan_amount;
+	}
+
+	@FindBy(xpath = "//div[@class='css-text-146c3p1 text-neutral-900 text-xl font-semibold']")
+	private WebElement loan_amount;
+
+	public WebElement loan_amount() {
+		return loan_amount;
 	}
 
 	@FindBy(xpath = "//div[@class='css-text-146c3p1']//*[name()='svg']")
@@ -306,33 +344,20 @@ public class Retailflow_Obj {
 	public WebElement loan_amount_confirm() {
 		return loan_amount_confirm;
 	}
+	
+	@FindBy(xpath = "//div[contains(text(),'Interest Only')]")
+	private WebElement loan_Interest_only;
 
-	@FindBy(xpath = "(//span[@id=\"confirm\"])[1]")
-	private WebElement lamf_discard;
-
-	public WebElement lamf_discard() {
-		return lamf_discard;
+	public WebElement loan_Interest_only() {
+		return loan_Interest_only;
 	}
+	
+	@FindBy(xpath = "(//div[@class='css-view-175oi2r r-cursor-1loqt21 r-touchAction-1otgn73 flex-1 py-2 rounded-lg ml-1 bg-white'])[1]")
+	private WebElement loan_EMI;
 
-	@FindBy(xpath = "//div/input[@id='OtherReason_LAMF']")
-	private WebElement discard_otherreason;
-
-	public WebElement discard_otherreason() {
-		return discard_otherreason;
-	}
-
-	@FindBy(xpath = "(//button[contains(text(),'Discard and start a new loan')])[1]")
-	private WebElement discard_startnewloan;
-
-	public WebElement discard_startnewloan() {
-		return discard_startnewloan;
-	}
-
-	@FindBy(xpath = "//div[@class=\"mt-4 modal-close-LAMF text-center pt-3.5 pb-3 cursor-pointer bg-indigo-500 text-white rounded-xl text-sm\"]")
-	private WebElement discard_cancel;
-
-	public WebElement discard_cancel() {
-		return discard_cancel;
-	}
-
+	public WebElement loan_EMI() {
+		return loan_EMI;
+	}	
+			
+	
 }

@@ -7,7 +7,7 @@ Feature: Check the functionality of Dhanlap web application
     And Enter the valid Sign up Mobile Number
     And tick the checkbox agree to ark neo finance
     And Click the sendotp button	
-    And Enter the six digit mobile otp
+    And Enter the six digit mobile sign up otp
     And click the verify button
     And Enter the valid Sign up email id
     And Click the sendotp button	
