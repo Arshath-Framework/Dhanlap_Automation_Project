@@ -358,6 +358,13 @@ public class Retailflow_Obj {
 	public WebElement loan_EMI() {
 		return loan_EMI;
 	}	
+	
+	@FindBy(xpath = "(//div[@class='css-text-146c3p1 pt-2 pb-1.5 px-4 text-center text-white font-normal text-xs uppercase'])[1]")
+	private WebElement loan_Lowest_Interest_only;
+
+	public WebElement loan_Lowest_Interest_only() {
+		return loan_Lowest_Interest_only;
+	}	
 			
 	
 }
